@@ -1,1 +1,2 @@
 {"timestamp": "2027-01-01T10:25:16+07:00", "batch_start": 1, "batch_end": 3100, "total_feeds": 3100, "new_articles": 11824, "duplicates": 66, "total_db_articles": 4020, "repo_size_mb": 351.4, "stopped_early_by_time_budget": false}
+{"timestamp": "2027-01-01T22:18:19+07:00", "batch_start": 1, "batch_end": 3100, "total_feeds": 3100, "new_articles": 7797, "duplicates": 3843, "total_db_articles": 4824, "repo_size_mb": 346.72, "stopped_early_by_time_budget": false}
