@@ -1,0 +1,29 @@
+{
+  "generated_at": "2027-01-01T10:24:53+07:00",
+  "total_articles": 10000,
+  "by_category": {
+    "General": 9736,
+    "Business & Policy": 76,
+    "Gadgets": 104,
+    "AI & Tech": 32,
+    "EV & Auto": 15,
+    "Hardware & Chips": 37
+  },
+  "top_sources": {
+    "Co": 233,
+    "Com": 187,
+    "Eater": 98,
+    "Pizzatoday": 19,
+    "Org": 17,
+    "Uncorkbc": 15,
+    "Nypost": 15,
+    "Beersmith": 15,
+    "Simplystacie": 15,
+    "Queenketo": 15,
+    "Mindbodygreen": 15,
+    "Healthygreenkitchen": 15,
+    "Lowcarbafrica": 15,
+    "Food-safety": 15,
+    "Girlcarnivore": 15
+  }
+}
